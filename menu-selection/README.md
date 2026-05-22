@@ -4,8 +4,6 @@ A small practice project from my React + TypeScript portfolio. It builds a reusa
 
 ![App preview](./docs/SelectProj.png)
 
-> Add your screenshot at `docs/preview.png` (or change the path above).
-
 ## What this project is about
 
 You get two select areas on one page:
